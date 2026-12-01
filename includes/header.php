@@ -10,6 +10,7 @@ if (!isset($page_title)) { $page_title = 'Online Voting System'; }
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?php echo e($page_title); ?> | Online Voting System</title>
 <link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/style.css">
+  <link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/theme.css">
 </head>
 <body>
 <div class="topbar">
