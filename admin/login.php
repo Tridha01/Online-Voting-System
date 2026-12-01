@@ -50,6 +50,7 @@ input{width:100%;padding:9px;border:1px solid #aab;border-radius:4px;box-sizing:
 button{margin-top:16px;width:100%;background:#1F4E79;color:#fff;border:0;padding:10px;border-radius:4px;font-size:15px;cursor:pointer}
 .msg{padding:10px 14px;border-radius:4px;margin-bottom:10px;background:#fde7e7;border:1px solid #e0a3a3}
 </style>
+    <link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/theme.css">
 </head>
 <body>
 <div class="box">
