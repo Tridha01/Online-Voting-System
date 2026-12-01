@@ -41,6 +41,7 @@ input[type=text],input[type=password],input[type=datetime-local],select,textarea
 .winner{font-size:18px;font-weight:bold;color:#1F4E79}
 form.inline{display:inline}
 </style>
+  <link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/theme.css">
 </head>
 <body>
 <div class="topbar">
